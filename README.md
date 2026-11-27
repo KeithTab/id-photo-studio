@@ -7,8 +7,6 @@ A small Python tool that turns a portrait into a **480 × 640 ID photo** for Chi
 
 It removes the background with [ISNet](https://github.com/danielgatis/rembg), centres the subject with a face detector, and writes a 300 DPI JPEG sized for the usual 20–40 KB upload limit.
 
-![ID photo framing guide](docs/layout-guide.png)
-
 ## Features
 
 - AI background removal — no green screen needed
